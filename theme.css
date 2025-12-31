@@ -1,0 +1,61 @@
+/* Spacing & general */
+:root {
+    --padding-sm: 10px;
+    --padding-md: 20px;
+    --gap-md: 20px;
+    --radius-md: 10px;
+
+    /* Generic UI variables */
+    --page-bg: linear-gradient(135deg,#ff6b6b 0%,#ffd56b 50%,#6bffd5 100%);
+    --card-bg: rgba(255,255,255,0.06);
+    --card-glass: rgba(255,255,255,0.08);
+    --text-primary-color: #06121a;
+    --text-secondary-color: rgba(0,0,0,0.55);
+    --divider-color: rgba(0,0,0,0.12);
+    --btn-gradient: linear-gradient(90deg,#ffd56b,#ff6b6b);
+    --btn-text: #06121a;
+    --shadow-strong: 0 12px 30px rgba(11,15,26,0.35);
+    --shadow-soft: 0 6px 18px rgba(11,15,26,0.18);
+}
+
+/* Vibrant (default) */
+:root, [data-theme="vibrant"] {
+    --page-bg: linear-gradient(135deg,#ff6b6b 0%,#ffd56b 50%,#6bffd5 100%);
+    --card-bg: rgba(255,255,255,0.06);
+    --card-glass: rgba(255,255,255,0.08);
+    --text-primary-color: #06121a;
+    --text-secondary-color: rgba(6,18,26,0.6);
+    --divider-color: rgba(6,18,26,0.12);
+    --btn-gradient: linear-gradient(90deg,#ffd56b,#ff6b6b);
+    --btn-text: #06121a;
+}
+
+/* Neon Dark */
+[data-theme="neon"] {
+    --page-bg: linear-gradient(180deg,#0b0f1a 0%,#071226 100%);
+    --card-bg: rgba(255,255,255,0.02);
+    --card-glass: rgba(0,0,0,0.5);
+    --text-primary-color: #e6fffb;
+    --text-secondary-color: rgba(230,255,251,0.7);
+    --divider-color: rgba(230,255,251,0.06);
+    --btn-gradient: linear-gradient(90deg,#00ffe7,#ff3d81);
+    --btn-text: #06121a;
+    --shadow-strong: 0 8px 30px rgba(0,255,231,0.06);
+}
+
+/* Pastel */
+[data-theme="pastel"] {
+    --page-bg: linear-gradient(135deg,#ffd3e0 0%,#cfe8ff 50%,#d7ffd9 100%);
+    --card-bg: rgba(255,255,255,0.85);
+    --card-glass: rgba(255,255,255,0.9);
+    --text-primary-color: #102028;
+    --text-secondary-color: rgba(16,32,40,0.6);
+    --divider-color: rgba(16,32,40,0.08);
+    --btn-gradient: linear-gradient(90deg,#cfe8ff,#ffd3e0);
+    --btn-text: #102028;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+}
